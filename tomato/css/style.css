@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1a0033, #000);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* 共通 */
+.screen {
+  display: none;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.screen.active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ルール画面 */
+.rule-text {
+  max-width: 600px;
+  text-align: center;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+button {
+  background: #00ffe1;
+  border: none;
+  color: #000;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ffe1;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+.player-setting {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.player-setting input {
+  width: 60px;
+  margin: 0 6px;
+  padding: 6px;
+  border-radius: 6px;
+  border: none;
+  text-align: center;
+}
+
+/* ゲーム画面 */
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#turnDisplay {
+  font-size: 18px;
+  text-shadow: 0 0 8px #ff00ff;
+}
+
+.controls button {
+  margin-left: 10px;
+}
+
+/* カード表示エリア */
+#cardArea {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+
+.card {
+  background: linear-gradient(135deg, #ff0080, #7928ca);
+  border-radius: 16px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 0 20px #ff00ff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card img {
+  width: 100%;
+  max-width: 120px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  filter: drop-shadow(0 0 8px #fff);
+}
+
+.card-text {
+  margin-top: 6px;
+  font-size: 14px;
+  text-shadow: 0 0 6px #00ffe1;
+}
+
+
+/* スマホ対応 */
+@media (max-width: 600px) {
+  .card img {
+    max-width: 90px;
+  }
+}
